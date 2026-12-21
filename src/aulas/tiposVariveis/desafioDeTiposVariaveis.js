@@ -10,6 +10,7 @@ let cpf = "12345678900";
 let enderecoPessoa = "Rua das Flores, 123, Bairro Jardim, Cidade Exemplo, Estado Exemplo, CEP 12345-678";
 let recebePensao = true;
 
+//Criando variáveis com tipos diferentes
 let carrinho = "Azul";
 let xicaraCheia = true;
 let quantidadeDePessoas = 4;
